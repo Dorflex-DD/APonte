@@ -1,4 +1,4 @@
-<p align="center"><img src="telas/moderno-escuro.png" alt="APonte v2.0.0 — Moderno Escuro (WinUI 3 + Mica GPU)" width="90%"></p>
+<p align="center"><img src="telas/moderno-escuro.png" alt="APonte v2.0.6 — Moderno Escuro (WinUI 3 + Mica GPU)" width="90%"></p>
 
 <p align="center">
 <img src="https://img.shields.io/github/v/release/Dorflex-DD/APonte?label=vers%C3%A3o&color=1D5FB4" alt="versão">
@@ -57,13 +57,22 @@ Troque o visual instantaneamente em **Configurações → Aparência** sem reini
 | <img src="telas/ajuda.png" width="420"><br>Ajuda e atalhos / *Help and shortcuts* | <img src="telas/confirmacao.png" width="320"><br>Diálogo de confirmação / *Confirmation dialog* |
 
 ## Baixar / Download
-- [Instalador `.msi` e portátil `.zip` — versão mais nova (v2.0.0) / `.msi` installer and `.zip` portable — latest release (v2.0.0)](https://github.com/Dorflex-DD/APonte/releases/latest)
+- [Instalador `.msi` e portátil `.zip` — versão mais nova (v2.0.6) / `.msi` installer and `.zip` portable — latest release (v2.0.6)](https://github.com/Dorflex-DD/APonte/releases/latest)
 
 Windows 10/11 x64 · Autocontido (`.NET 11 Native AOT` + `WinUI 3` + motor `Rust`, sem precisar instalar runtime adicional). / *Self-contained (`.NET 11 Native AOT` + `WinUI 3` + `Rust` engine, no separate runtime installation required).*
 
-## Novidades / What's new — v2.0.0
-- Nova interface 100% em **WinUI 3 + .NET 11 Native AOT** e motor **Rust 2024** (QUIC TLS 1.3, DXGI Desktop Duplication e hooks nativos), totalmente autocontida. / *Full rewrite to **WinUI 3 + .NET 11 Native AOT** and **Rust 2024** engine (QUIC TLS 1.3, DXGI Desktop Duplication, native hooks), completely self-contained.*
-- Os **3 visuais oficiais** na mesma versão (**Moderno Claro/Escuro**, **Windows 7 Normal** e **Windows 7 Clássico**) com troca imediata em Configurações → Aparência. / *All **3 official visuals** in one release (**Modern Light/Dark**, **Windows 7 Normal**, and **Windows 7 Classic**) with instant switching.*
-- Todas as 19 janelas, diálogos, menus de janela, menus de clique direito, paleta de comandos (`Ctrl+K`) e menu da bandeja reformulados no novo padrão, mantendo compatibilidade com os dados das versões anteriores. / *All 19 windows, dialogs, menus, command palette (`Ctrl+K`), and tray flyout rebuilt while keeping backward data compatibility.*
+## Novidades / What's new — v2.0.6
+
+- A janela principal abre em Sua mesa. Organize os monitores à esquerda e acompanhe a conexão, o compartilhamento e a atividade à direita.
+- Corrigido o congelamento ao abrir Computadores aprovados. Os nomes longos no mapa podem ocupar duas linhas e o nome completo aparece na dica.
+- No instalador, a cópia de segurança dos dados antes da atualização funciona sem depender da instalação separada do .NET.
+- Adicionado menu de contexto com botão direito nos computadores aprovados em "Conectar a…" e em "Configurações > Computadores aprovados".
+- Ajustado o limite mínimo de legibilidade de monitores pequenos na mesa e atualizada a tradução de avisos de abertura em inglês.
+
+- The main window opens on Your desk. Arrange monitors on the left and see the connection, sharing options and activity on the right.
+- Fixed the freeze when opening Approved computers. Long names on the desk map can wrap to two lines, with the full name in a tooltip.
+- The installer can back up your data before upgrading without requiring a separate .NET installation.
+- Added right-click context menu on approved computers in "Connect to…" and "Settings > Approved computers".
+- Refined small-monitor legibility threshold on the desk map and updated English launch warning translation.
 
 <sub>© 2024-2026 Fabio Fernando Giacomelli. Uso somente com autorização escrita do autor. / Use only with the author's written authorization.</sub>

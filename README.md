@@ -8,7 +8,9 @@
 
 **v2.0.8** · Windows 10 (build 19041 ou superior) ou 11, x64 · Requer o [.NET Desktop Runtime 11 x64](https://dotnet.microsoft.com/pt-br/download/dotnet/11.0)
 
-![Painel do APonte com quatro monitores, controles de compartilhamento e atividade recente](telas/v2.0.8/painel.png)
+![Painel do Cliente conectado ao PC-SERVIDOR, com três telas no mapa](telas/v2.0.8/cliente-conectado.png)
+
+**Cliente conectado · 2 computadores, 3 telas.** Nesta demonstração, a tela 1 é do notebook cliente. As telas 2 e 3 são do servidor. A lista à esquerda mostra apenas o servidor conectado. Para mudar a posição das telas, use o [painel do Servidor](telas/v2.0.8/painel.png).
 
 ## O que mudou na 2.0.8
 

@@ -8,7 +8,9 @@
 
 **v2.0.8** · Windows 10 (build 19041 or later) or 11, x64 · Requires [.NET Desktop Runtime 11 x64](https://dotnet.microsoft.com/en-us/download/dotnet/11.0)
 
-![APonte dashboard with four displays, sharing controls and recent activity](telas/v2.0.8/painel.png)
+![Client dashboard connected to PC-SERVIDOR with three displays on the map](telas/v2.0.8/cliente-conectado.png)
+
+**Connected client · 2 computers, 3 displays.** In this demo, display 1 belongs to the client laptop. Displays 2 and 3 belong to the server. The sidebar lists just the connected server. To rearrange the displays, use the [Server dashboard](telas/v2.0.8/painel.png).
 
 ## What's new in 2.0.8
 

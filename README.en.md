@@ -4,19 +4,21 @@
 
 **One mouse and keyboard for multiple Windows PCs.** Move the pointer across the edge of a display to keep working on another computer. The keyboard follows. You can also copy a file on one PC and paste it on the other.
 
-[**Download MSI installer**](https://github.com/Dorflex-DD/APonte/releases/download/v2.0.9/APonte_v2.0.9_instalador_sem-runtime.msi)　·　[**Download portable ZIP**](https://github.com/Dorflex-DD/APonte/releases/download/v2.0.9/APonte_v2.0.9_executavel_sem-runtime.zip)　·　[Latest release](https://github.com/Dorflex-DD/APonte/releases/latest)
+[**Download MSI installer**](https://github.com/Dorflex-DD/APonte/releases/download/v2.0.10/APonte_v2.0.10_instalador_sem-runtime.msi)　·　[**Download portable ZIP**](https://github.com/Dorflex-DD/APonte/releases/download/v2.0.10/APonte_v2.0.10_executavel_sem-runtime.zip)　·　[Latest release](https://github.com/Dorflex-DD/APonte/releases/latest)
 
-**v2.0.9** · Windows 10 (build 19041 or later) or 11, x64 · Requires [.NET Desktop Runtime 11 x64](https://dotnet.microsoft.com/en-us/download/dotnet/11.0)
+**v2.0.10** · Windows 10 (build 19041 or later) or 11, x64 · Requires [.NET Desktop Runtime 11 x64](https://dotnet.microsoft.com/en-us/download/dotnet/11.0)
 
 ![Client dashboard connected to PC-SERVIDOR with three displays on the map](telas/v2.0.9/cliente-conectado.png)
 
 **Connected client · 2 computers, 3 displays.** In this demo, display 1 belongs to the client laptop. Displays 2 and 3 belong to the server. The sidebar lists just the connected server. To rearrange the displays, use the [Server dashboard](telas/v2.0.9/painel.png).
 
-## What's new in 2.0.9
+## What's new in 2.0.10
 
-The **Modern light** dashboard puts **Server** and **Client** above the computer list. The map shows each display's number and resolution. Zoom in to adjust a crossing or fit the entire layout in the window. Clipboard controls and recent activity appear below the map.
+Search and filters respond faster on large computer lists. The dashboard avoids refreshing the same information while idle, and closing a window releases its controls.
 
-**Light** is the default for new profiles. Updates keep your saved theme. To switch, open **Settings → Appearance → Modern**.
+Remote viewing and file transfers use less memory. Settings opens faster, and the display map skips repeated redraws.
+
+**Light** remains the default for new profiles. The update keeps your saved theme, your choice of **Server** or **Client**, and your display positions.
 
 ## Connect two PCs
 
@@ -46,11 +48,11 @@ Choose which items can move between PCs under **Copy and Paste**. To send a file
 
 | Package | When to use it | How to update |
 | --- | --- | --- |
-| [MSI installer](https://github.com/Dorflex-DD/APonte/releases/download/v2.0.9/APonte_v2.0.9_instalador_sem-runtime.msi) | Installs the Windows service and shortcuts. Requires administrator access. | Run the MSI over your existing installation. **Do not uninstall first** because uninstalling removes your data. |
-| [Portable ZIP](https://github.com/Dorflex-DD/APonte/releases/download/v2.0.9/APonte_v2.0.9_executavel_sem-runtime.zip) | Runs from a folder without installation. | Close APonte, back up the current folder and extract the ZIP while keeping your data folder. |
+| [MSI installer](https://github.com/Dorflex-DD/APonte/releases/download/v2.0.10/APonte_v2.0.10_instalador_sem-runtime.msi) | Installs the Windows service and shortcuts. Requires administrator access. | Run the MSI over your existing installation. **Do not uninstall first** because uninstalling removes your data. |
+| [Portable ZIP](https://github.com/Dorflex-DD/APonte/releases/download/v2.0.10/APonte_v2.0.10_executavel_sem-runtime.zip) | Runs from a folder without installation. | Close APonte, back up the current folder and extract the ZIP while keeping your data folder. |
 
 APonte checks the signature of the hash list before applying an update.
 
-[Changelog](https://github.com/Dorflex-DD/APonte/releases/download/v2.0.9/CHANGELOG.en.txt) · [SHA-256 hashes](https://github.com/Dorflex-DD/APonte/releases/download/v2.0.9/SHA256.txt) · [Hash list signature](https://github.com/Dorflex-DD/APonte/releases/download/v2.0.9/SHA256.txt.sig) · Also available on [GitLab](https://gitlab.com/fabioffg/APonte/-/releases/permalink/latest)
+[Changelog](https://github.com/Dorflex-DD/APonte/releases/download/v2.0.10/CHANGELOG.en.txt) · [SHA-256 hashes](https://github.com/Dorflex-DD/APonte/releases/download/v2.0.10/SHA256.txt) · [Hash list signature](https://github.com/Dorflex-DD/APonte/releases/download/v2.0.10/SHA256.txt.sig) · Also available on [GitLab](https://gitlab.com/fabioffg/APonte/-/releases/permalink/latest)
 
 © 2024–2026 Fabio Fernando Giacomelli. Use requires written authorization from the author. [Terms of use](LICENSE)
